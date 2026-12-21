@@ -1,6 +1,6 @@
 # bnoonan.org
 
-Personal research website of Brice P. Noonan. Built with Next.js and Tailwind CSS, deployed on Vercel.
+Personal research website of Brice P. Noonan. Built with Next.js and Tailwind CSS. Pushes to `main` deploy automatically on Vercel.
 
 - `app/`: pages (home, research, publications, people, teaching)
 - `data/publications.json`: publication list
