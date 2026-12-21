@@ -1,4 +1,8 @@
-import type { Pub } from '@/lib/pubs';
+import { splitTaxa, type Pub } from '@/lib/pubs';
+
+function Title({ text }: { text: string }) {
+  return <>{splitTaxa(text).map((part, i) => (i % 2 ? <em key={i}>{part}</em> : part))}</>;
+}
 
 function Authors({ text }: { text: string }) {
   // Bold the author's own name wherever it appears.
@@ -18,10 +22,10 @@ export function PubItem({ pub, compact = false }: { pub: Pub; compact?: boolean 
       <h3 className={`font-display leading-snug text-ink ${compact ? 'text-lg' : 'text-[1.1rem]'}`}>
         {pub.doi ? (
           <a href={`https://doi.org/${pub.doi}`} className="decoration-signal-dark/40 underline-offset-4 hover:underline">
-            {pub.title}
+            <Title text={pub.title} />
           </a>
         ) : (
-          pub.title
+          <Title text={pub.title} />
         )}
       </h3>
       {!compact && (
