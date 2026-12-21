@@ -1,0 +1,1046 @@
+[
+ {
+  "id": 0,
+  "year": 2025,
+  "authors": "Colston, T. J., F.G.R. França, B.P. Noonan, C.R. Jackson",
+  "title": "Gut microbiome community assembly across three snake communities",
+  "venue": "Integrative and Comparative Biology 65(3): 747–759",
+  "doi": "10.1093/icb/icaf136",
+  "tags": [
+   "other"
+  ],
+  "featured": false
+ },
+ {
+  "id": 1,
+  "year": 2025,
+  "authors": "Ana Paula Vieira de Oliveira, A. D'Angiolella, J.A.R. Azevedo, L.J. Vitt, G.R. Colli, E.L. Choueri, T. Gamble, P. Taucce, M.T. Rodrigues, B.P. Noonan, T.C.S. Avila-Pires, F.P. Werneck",
+  "title": "The influence of historical climate cycles on the diversification and demography of species from the Neotropical lizard group Anolis chrysolepis",
+  "venue": "Biological Journal of the Linnean Society 144(3): blaf006",
+  "doi": "10.1093/biolinnean/blaf006",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/389939818",
+  "pdf": false
+ },
+ {
+  "id": 2,
+  "year": 2023,
+  "authors": "Ísis da Costa Arantes, M.M. Vasconcellos, M.L. Smith, R.C. Garrick, G.R. Colli, B.P. Noonan",
+  "title": "Species limits and diversification of the Dendropsophus rubicundulus subgroup (Anura, Hylidae) in Neotropical savannas",
+  "venue": "Molecular Phylogenetics and Evolution 186: 107843",
+  "doi": "10.1016/j.ympev.2023.107843",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/371337209",
+  "pdf": false
+ },
+ {
+  "id": 3,
+  "year": 2023,
+  "authors": "Lawrence, J.P., B. Rojas, A. Blanchette, R. Saporito, J. Mappes, A. Fouquet, B.P. Noonan",
+  "title": "Linking Predator Responses to Alkaloid Variability in Poison Frogs",
+  "venue": "Journal of Chemical Ecology 49(3-4): 195–204",
+  "doi": "10.1007/s10886-023-01412-7",
+  "tags": [
+   "signals"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/368889980",
+  "pdf": true
+ },
+ {
+  "id": 4,
+  "year": 2023,
+  "authors": "Jowers, M.J., U. Smart, S. Sánchez-Ramírez, J.C. Murphy, A. Gómez, R.J. Bosque, G.C. Sarker, B.P. Noonan, J.F. Faria, D.J. Harris, N.J. da Silva Jr., A.L.C. Prudente, J. Weber, P.J.R. Kok, G.A. Rivas, R.C. Jadin, M. Sasa, A. Muñoz-Mérida, G. Moreno-Rueda, E.N. Smith",
+  "title": "Unveiling underestimated species diversity within the Central American Coralsnake, a medically important complex of venomous taxa",
+  "venue": "Scientific Reports 13(1): 11674",
+  "doi": "10.1038/s41598-023-37734-5",
+  "tags": [
+   "phylogenetics",
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/372469130",
+  "pdf": true
+ },
+ {
+  "id": 5,
+  "year": 2022,
+  "authors": "Lujan, N.K., J.E. Colm, J.T. Weir, F.A. Montgomery, B.P. Noonan, N.R. Lovejoy, N.E. Mandrak",
+  "title": "Genomic population structure of Grass Pickerel (Esox americanus vermiculatus) in Canada: management guidance for an at-risk fish at its northern range limit",
+  "venue": "Conservation Genetics 23(4): 713–725",
+  "doi": "10.1007/s10592-022-01450-w",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/360900137",
+  "pdf": true
+ },
+ {
+  "id": 6,
+  "year": 2022,
+  "authors": "Bosque, R.J., C. Hyseni, M.L.G. Santos, E. Rangel, C.J. da Silva Dias, J.B. Hearin, N.J. da Silva Jr., F.M.C.B. Domingos, G.R. Colli, B.P. Noonan",
+  "title": "Müllerian mimicry and the coloration patterns of sympatric coral snakes",
+  "venue": "Biological Journal of the Linnean Society 135(4): 645–651",
+  "doi": "10.1093/biolinnean/blab155",
+  "tags": [
+   "signals"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/357912108",
+  "pdf": false
+ },
+ {
+  "id": 7,
+  "year": 2021,
+  "authors": "Paul M. Hime, A.R. Lemmon, E.C. Moriarty Lemmon, E. Scott-Prendini, J.M. Brown, R.C. Thomson, J.D. Kratovil, B.P. Noonan, R.A. Pyron, P.L.V. Peloso, M.L. Kortyna, J.S. Keogh, S.C. Donnellan, R.L. Mueller, C.J. Raxworthy, K. Kunte, S. Ron, S. Das, N. Gaitonde, D.M. Green, J. Labisko, J. Che, D.W. Weisrock",
+  "title": "Phylogenomics Reveals Ancient Gene Tree Discordance in the Amphibian Tree of Life",
+  "venue": "Systematic Biology 70(1): 49–66",
+  "doi": "10.1093/sysbio/syaa034",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/352419522",
+  "pdf": true
+ },
+ {
+  "id": 8,
+  "year": 2020,
+  "authors": "Lujan, N.K., J. Weir, B.P. Noonan, N. Lovejoy, N. Mandrak",
+  "title": "Is Niagara Falls a barrier to gene flow in riverine fishes? A test using genome‐wide SNP data from seven native species",
+  "venue": "Molecular Ecology 29(7): 1235–1249",
+  "doi": "10.1111/mec.15406",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/340100957",
+  "pdf": true
+ },
+ {
+  "id": 9,
+  "year": 2020,
+  "authors": "J.P. Vacher, J. Chave, F. Ficetola, G. Sommeria-Klein, S. Tao, C. Thebaud, M. Blanc, A. Camacho, J. Cassimiro, T.J. Colston, M. Dewynter, R. Ernst, P. Gaucher; J. Gomes, R. Jairam, P. Kok, J. Lima, Q. Martinez, C. Marty, B.P. Noonan, P. Nunes, P. Ouboter, R. Recoder, M.T. Rodrigues, A. Snyder, S. de Sousa, A. Fouquet",
+  "title": "Large‐scale DNA‐based survey of frogs in Amazonia suggests a vast underestimation of species richness and endemism",
+  "venue": "Journal of Biogeography 47(8): 1781–1791",
+  "doi": "10.1111/jbi.13847",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/341453590",
+  "pdf": true
+ },
+ {
+  "id": 10,
+  "year": 2020,
+  "authors": "Colston, T.J., B.P. Noonan, M.L. Smith, R.A. Pyron",
+  "title": "Availability of Recently Described Ptychadena (Anura: Ptychadenidae) Nomina from Ethiopia",
+  "venue": "Zootaxa 4786(2)",
+  "doi": "10.11646/zootaxa.4786.2.11",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/341831201",
+  "pdf": true
+ },
+ {
+  "id": 11,
+  "year": 2020,
+  "authors": "Sterling, K.A., S.V. Nielsen, A.J. Brown, M.L. Warren Jr., B.P. Noonan",
+  "title": "Cryptic diversity among Yazoo Darters (Percidae: Etheostoma raneyi ) in disjunct watersheds of northern Mississippi",
+  "venue": "PeerJ 8: e9014",
+  "doi": "10.7717/peerj.9014",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/341131218",
+  "pdf": true
+ },
+ {
+  "id": 12,
+  "year": 2020,
+  "authors": "F.T. Burbrink, F.G. Grazziotin, R.A. Pyron, D. Cundall, S. Donnellan, F. Irish, S. Keogh, F. Kraus, R.W. Murphy, B.P. Noonan, S. Ruane, C.J. Raxworthy, A.R. Lemmon, E.M. Lemmon, H. Zaher",
+  "title": "Interrogating Genomic-Scale Data for Squamata (Lizards, Snakes, and Amphisbaenians) Shows no Support for Key Traditional Morphological Relationships",
+  "venue": "Systematic Biology 69(3): 502–520",
+  "doi": "10.1093/sysbio/syz062",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/336032092",
+  "pdf": true
+ },
+ {
+  "id": 13,
+  "year": 2019,
+  "authors": "Lawrence, J.P., B. Rojas, A. Fouquet, J. Mappes, A. Blanchette, R.A. Saporito, R.J. Bosque, E.A. Courtois, B.P. Noonan",
+  "title": "Weak warning signals can persist in the absence of gene flow",
+  "venue": "Proceedings of the National Academy of Sciences 116(38): 19037–19045",
+  "doi": "10.1073/pnas.1901872116",
+  "tags": [
+   "signals"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/335587550",
+  "pdf": true
+ },
+ {
+  "id": 14,
+  "year": 2019,
+  "authors": "Fouquet, A., B. Ferrier, J. Salmona, S. Tierera, J.-P. Vacher, E.A. Courtois, P. Gaucher, J.D. Lima, P.M.S. Nunes, S.M. de Souza, M.T. Rodrigues, B.P. Noonan, B. de Thoisy",
+  "title": "Phenotypic and life-history diversification in Amazonian frogs despite past introgressions",
+  "venue": "Molecular Phylogenetics and Evolution 130: 169–180",
+  "doi": "10.1016/j.ympev.2018.09.010",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/328101485",
+  "pdf": false
+ },
+ {
+  "id": 15,
+  "year": 2019,
+  "authors": "Pinheiro, P.D.P., P.J.R. Kok, B.P. Noonan, B. Means, C.F.B.D. Haddad, J. Faivovich",
+  "title": "A new genus of Cophomantini, with comments on the taxonomic status of Boana liliae (Anura: Hylidae)",
+  "venue": "Zoological Journal of the Linnean Society 185(1): 226–245",
+  "doi": "10.1093/zoolinnean/zly030",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/326254811",
+  "pdf": false
+ },
+ {
+  "id": 16,
+  "year": 2018,
+  "authors": "Noonan, B.P.",
+  "title": "Biogeography",
+  "venue": "Pp. 52–63 in B. De Dijn (ed.), Natural History and Ecology of Suriname. LM Publishers, Volendam",
+  "doi": null,
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false
+ },
+ {
+  "id": 17,
+  "year": 2018,
+  "authors": "Bosque, R.J., J.P. Lawrence, R. Buchholz, G.R. Colli, J. Heppard, B.P. Noonan",
+  "title": "Diversity of warning signal and social interaction influences the evolution of imperfect mimicry",
+  "venue": "Ecology and Evolution 8(15): 7490–7499",
+  "doi": "10.1002/ece3.4272",
+  "tags": [
+   "signals"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/326178571",
+  "pdf": true
+ },
+ {
+  "id": 18,
+  "year": 2018,
+  "authors": "Nielsen, S.V., S.R. Daniels, W. Conradie, M.P. Heinicke, B.P. Noonan",
+  "title": "Multilocus phylogenetics in a widespread African anuran lineage (Brevicipitidae: Breviceps ) reveals patterns of diversity reflecting geoclimatic change",
+  "venue": "Journal of Biogeography 45(9): 2067–2079",
+  "doi": "10.1111/jbi.13394",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/326133204",
+  "pdf": false
+ },
+ {
+  "id": 19,
+  "year": 2018,
+  "authors": "Lawrence, J.P., M. Mahony, B.P. Noonan",
+  "title": "Differential responses of avian and mammalian predators to phenotypic variation in Australian Brood Frogs",
+  "venue": "PLOS ONE 13(4): e0195446",
+  "doi": "10.1371/journal.pone.0195446",
+  "tags": [
+   "signals"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/324226765",
+  "pdf": true
+ },
+ {
+  "id": 20,
+  "year": 2018,
+  "authors": "Lawrence, J.P., B.P. Noonan",
+  "title": "Avian learning favors colorful, not bright, signals",
+  "venue": "PLOS ONE 13(3): e0194279",
+  "doi": "10.1371/journal.pone.0194279",
+  "tags": [
+   "signals"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/323946246",
+  "pdf": true
+ },
+ {
+  "id": 21,
+  "year": 2018,
+  "authors": "Pan, Z., S.R. Baerson, M. Wang, J. Bajsa-Hirschel, A.M. Rimando, X. Wang, N.P.D. Nanayakkara, B.P. Noonan, M.E. Fromm, F.E. Dayan, I. Khan, S.O. Duke",
+  "title": "A cytochrome P450 CYP71 enzyme expressed in Sorghum bicolor root hair cells participates in the biosynthesis of the benzoquinone allelochemical sorgoleone",
+  "venue": "New Phytologist 218(2): 616–629",
+  "doi": "10.1111/nph.15037",
+  "tags": [
+   "other"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/323289568",
+  "pdf": true
+ },
+ {
+  "id": 22,
+  "year": 2017,
+  "authors": "Smith, M.L.*, B.P. Noonan, T.J. Colston",
+  "title": "Correction to ‘The role of climatic and geological events in generating diversity in Ethiopian grass frogs (genus Ptychadena )’",
+  "venue": "Royal Society Open Science 4(10): 171389",
+  "doi": "10.1098/rsos.171389",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/320469368",
+  "pdf": true,
+  "note": "Lead author was an undergraduate student"
+ },
+ {
+  "id": 23,
+  "year": 2017,
+  "authors": "Smith, M.L.*, B.P. Noonan, T.J. Colston",
+  "title": "The role of climatic and geological events in generating diversity in Ethiopian grass frogs (genusPtychadena)",
+  "venue": "Royal Society Open Science 4(8): 170021",
+  "doi": "10.1098/rsos.170021",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/319249258",
+  "pdf": true,
+  "note": "Lead author was an undergraduate student"
+ },
+ {
+  "id": 24,
+  "year": 2016,
+  "authors": "Bosque, R. J., B.P. Noonan, G.R. Colli",
+  "title": "Geographical coincidence and mimicry between harmless snakes (Colubridae: Oxyrhopus) and harmful models (Elapidae: Micrurus)",
+  "venue": "Global Ecology and Biogeography 25(2): 218–226",
+  "doi": "10.1111/geb.12401",
+  "tags": [
+   "signals",
+   "biogeography"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/285573615",
+  "pdf": true
+ },
+ {
+  "id": 25,
+  "year": 2016,
+  "authors": "Nielsen, S.V., P.M. Oliver, R.J. Laver, A.M. Bauer, B.P. Noonan",
+  "title": "Stripes, jewels and spines: further investigations into the evolution of defensive strategies in a chemically defended gecko radiation (Strophurus, Diplodactylidae)",
+  "venue": "Zoologica Scripta 45(5): 481–493",
+  "doi": "10.1111/zsc.12181",
+  "tags": [
+   "signals"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/303376643",
+  "pdf": true
+ },
+ {
+  "id": 26,
+  "year": 2015,
+  "authors": "Fouquet A., E.A. Courtois, D. Baudain, L.J. Dias, S. Marques Souza, B.P. Noonan, & M.T. Rodrigues",
+  "title": "The trans-riverine genetic structure of 28 Amazonian frog species is dependent on life history",
+  "venue": "Journal of Tropical Ecology 31(4): 361–373",
+  "doi": "10.1017/s0266467415000206",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/279210733",
+  "pdf": true
+ },
+ {
+  "id": 27,
+  "year": 2015,
+  "authors": "Colston, T. J., B.P. Noonan, C.R. Jackson",
+  "title": "Phylogenetic Analysis of Bacterial Communities in Different Regions of the Gastrointestinal Tract of Agkistrodon piscivorus, the Cottonmouth Snake",
+  "venue": "PLOS ONE 10(6): e0128793",
+  "doi": "10.1371/journal.pone.0128793",
+  "tags": [
+   "other"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/277782185",
+  "pdf": true
+ },
+ {
+  "id": 28,
+  "year": 2015,
+  "authors": "Reeder, T.W., T.M. Townsend, D.G. Mulcahy, B.P. Noonan, P.L. Wood, J.W. Sites Jr., J.J. Wiens",
+  "title": "Integrated Analyses Resolve Conflicts over Squamate Reptile Phylogeny and Reveal Unexpected Placements for Fossil Taxa",
+  "venue": "PLOS ONE 10(3): e0118199",
+  "doi": "10.1371/journal.pone.0118199",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/274087699",
+  "pdf": true
+ },
+ {
+  "id": 29,
+  "year": 2015,
+  "authors": "Blair, C., B.P. Noonan, J.L. Brown, A.P. Raselimanana, M. Vences, A.D. Yoder",
+  "title": "Multilocus phylogenetic and geospatial analyses illuminate diversification patterns and the biogeographic history of Malagasy endemic plated lizards (Gerrhosauridae: Zonosaurinae)",
+  "venue": "Journal of Evolutionary Biology 28(2): 481–492",
+  "doi": "10.1111/jeb.12586",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/271226655",
+  "pdf": true
+ },
+ {
+  "id": 30,
+  "year": 2014,
+  "authors": "Page, R.B., W. Sankamethawee, A.J. Pierce, K.A. Sterling, D.H. Reed, B.P. Noonan, T. Savini, G.A. Gale",
+  "title": "High throughput sequencing enables discovery of microsatellites from the puff-throated bulbul (Alophoixus pallidus) and assessment of genetic diversity in Khao Yai National Park, Thailand",
+  "venue": "Biochemical Systematics and Ecology 55: 176–183",
+  "doi": "10.1016/j.bse.2014.03.032",
+  "tags": [
+   "other"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/261717771",
+  "pdf": false
+ },
+ {
+  "id": 31,
+  "year": 2013,
+  "authors": "Recknagel, H., K.R. Elmer, B.P. Noonan, A.P. Raselimanana, A. Meyer, M. Vences",
+  "title": "Multi-gene phylogeny of Madagascar’s plated lizards, Zonosaurus and Tracheloptychus (Squamata: Gerrhosauridae)",
+  "venue": "Molecular Phylogenetics and Evolution 69(3): 1215–1221",
+  "doi": "10.1016/j.ympev.2013.06.013",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/247155811",
+  "pdf": false
+ },
+ {
+  "id": 32,
+  "year": 2013,
+  "authors": "Gonwouo, L.N., A.D. Ndeh, W.P. Tapondjou, B.P. Noonan",
+  "title": "Amphibia, Bufonidae, Didynamipus sjostedti Andersson, 1903: new records and a review of geographic distribution",
+  "venue": "Check List 9(4): 780",
+  "doi": "10.15560/9.4.780",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/284524988",
+  "pdf": true
+ },
+ {
+  "id": 33,
+  "year": 2013,
+  "authors": "Noonan, B.P., J.B. Pramuk, R.L Bezy, E. Sinclair, K. de Queiroz, J.W. Sites Jr",
+  "title": "Phylogenetic relationships within the lizard clade Xantusiidae: Using trees and divergence times to address evolutionary questions at multiple levels",
+  "venue": "Molecular Phylogenetics and Evolution 69(1): 109–122",
+  "doi": "10.1016/j.ympev.2013.05.017",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/237069218",
+  "pdf": true
+ },
+ {
+  "id": 34,
+  "year": 2013,
+  "authors": "Colston, T.J., F.G. Grazziotin, D.B. Shepard, L.J. Vitt, G.R. Colli, R.W. Henderson, S.B. Hedges, S. Bonatto, H. Zaher, B.P. Noonan, F.T. Burbrink",
+  "title": "Molecular systematics and historical biogeography of tree boas (Corallus spp.)",
+  "venue": "Molecular Phylogenetics and Evolution 66(3): 953–959",
+  "doi": "10.1016/j.ympev.2012.11.027",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/233974857",
+  "pdf": true
+ },
+ {
+  "id": 35,
+  "year": 2012,
+  "authors": "Wiens, J.J., C.R. Hutter, D.G. Mulcahy, B.P. Noonan, T.M. Townsend, J.W. Sites Jr., T.W. Reeder",
+  "title": "Resolving the phylogeny of lizards and snakes (Squamata) with extensive sampling of genes and species",
+  "venue": "Biology Letters 8(6): 1043–1046",
+  "doi": "10.1098/rsbl.2012.0703",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/230885029",
+  "pdf": true
+ },
+ {
+  "id": 36,
+  "year": 2012,
+  "authors": "Mulcahy, D.G., B.P. Noonan, T. Moss, T.M. Townsend, T.W. Reeder, J.W. Sites Jr., & J.J. Wiens",
+  "title": "Estimating divergence dates and evaluating dating methods using phylogenomic and mitochondrial data in squamate reptiles",
+  "venue": "Molecular Phylogenetics and Evolution 65(3): 974–991",
+  "doi": "10.1016/j.ympev.2012.08.018",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/230863585",
+  "pdf": false
+ },
+ {
+  "id": 37,
+  "year": 2012,
+  "authors": "Salerno, P.E., S.R. Ron, J.C. Señaris, F. Rojas-Runjaic, B.P. Noonan, D.C. Cannatella",
+  "title": "Ancient tepui summits harbor young rather than old lineages of endemic frogs",
+  "venue": "Evolution 66(10): 3000–3013",
+  "doi": "10.1111/j.1558-5646.2012.01666.x",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/231740424",
+  "pdf": true
+ },
+ {
+  "id": 38,
+  "year": 2012,
+  "authors": "Sterling, K.A., D.H. Reed, B.P. Noonan, M.L. Warren Jr",
+  "title": "Genetic effects of habitat fragmentation and population isolation on Etheostoma raneyi (Percidae)",
+  "venue": "Conservation Genetics 13(3): 859–872",
+  "doi": "10.1007/s10592-012-0335-0",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/257549670",
+  "pdf": true
+ },
+ {
+  "id": 39,
+  "year": 2012,
+  "authors": "Fouquet, A., J.-B. Ledoux, C. Scotti-Saintagne, V. Dubut, B.P. Noonan & I. Scotti",
+  "title": "The interplay of dispersal limitation, rivers, and historical events shapes the genetic structure of an Amazonian frog",
+  "venue": "Biological Journal of the Linnean Society 106(2): 356–373",
+  "doi": "10.1111/j.1095-8312.2012.01871.x",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/236332565",
+  "pdf": true
+ },
+ {
+  "id": 40,
+  "year": 2012,
+  "authors": "Fouquet, A., B.P. Noonan, M.T. Rodrigues, N. Pech, A. Gilles & N.J. Gemmell",
+  "title": "Multiple Quaternary Refugia in the Eastern Guiana Shield Revealed by Comparative Phylogeography of 12 Frog Species",
+  "venue": "Systematic Biology 61(3): 461",
+  "doi": "10.1093/sysbio/syr130",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/221727766",
+  "pdf": true
+ },
+ {
+  "id": 41,
+  "year": 2011,
+  "authors": "D’Angiolella, A., T. Gamble, T. Avila-Pires, G.R. Colli, B.P. Noonan, & L.J. Vitt",
+  "title": "Anolis chrysolepis Duméril and Bibron, 1837 (Squamata: Iguanidae), Revisited: Molecular Phylogeny and Taxonomy of the Anolis chrysolepis Species Group",
+  "venue": "Bulletin of the Museum of Comparative Zoology 160(2): 35–63",
+  "doi": "10.3099/0027-4100-160.2.35",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/299604154",
+  "pdf": true
+ },
+ {
+  "id": 42,
+  "year": 2011,
+  "authors": "Townsend, T.M., D.G. Mulcahy, B.P. Noonan, J.W. Sites Jr., C.A. Kuczynski, J.J. Wiens & T.W. Reeder",
+  "title": "Phylogeny of iguanian lizards inferred from 29 nuclear loci, and a comparison of concatenated and species-tree approaches for an ancient, rapid radiation",
+  "venue": "Molecular Phylogenetics and Evolution 61(2): 363–380",
+  "doi": "10.1016/j.ympev.2011.07.008",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/51519945",
+  "pdf": false
+ },
+ {
+  "id": 43,
+  "year": 2011,
+  "authors": "Fouquet, A., B.P. Noonan, M. Blanc & V.G.D. Orrico",
+  "title": "Phylogenetic position of Dendropsophus gaucheri (Lescure and Marty 2000) highlights the need for an in-depth investigation of the phylogenetic relationships of Dendropsophus (Anura: Hylidae)",
+  "venue": "Zootaxa 3035(1)",
+  "doi": "10.11646/zootaxa.3035.1.3",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/236332510",
+  "pdf": true
+ },
+ {
+  "id": 44,
+  "year": 2011,
+  "authors": "Comeault, A.A. & B.P. Noonan",
+  "title": "Spatial variation in the fitness of divergent aposematic phenotypes of the poison frog, Dendrobates tinctorius",
+  "venue": "Journal of Evolutionary Biology 24(6): 1374–1379",
+  "doi": "10.1111/j.1420-9101.2011.02258.x",
+  "tags": [
+   "signals"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/50591788",
+  "pdf": true
+ },
+ {
+  "id": 45,
+  "year": 2011,
+  "authors": "Hataway, R.A., D.H. Reed, & B.P. Noonan",
+  "title": "Development of 10 microsatellite loci in the wolf spider Arctosa sancterosae (Araneae: Lycosidae)",
+  "venue": "Conservation Genetics Resources 3(2): 271–273",
+  "doi": "10.1007/s12686-010-9339-6",
+  "tags": [
+   "other"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/227099150",
+  "pdf": true
+ },
+ {
+  "id": 46,
+  "year": 2010,
+  "authors": "Barrio-Amorós, C.L., P. Salerno, F.J.M. Rojas-Runjaic & B.P. Noonan",
+  "title": "Amphibia, Hylidae, Osteocephalus exophthalmus Smith and Noonan, 2001: new country record and geographic distribution map, Venezuela",
+  "venue": "Check List 6(3): 463",
+  "doi": "10.15560/6.3.463",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/46422346",
+  "pdf": true
+ },
+ {
+  "id": 47,
+  "year": 2010,
+  "authors": "Baerson, S.R., J. Schröder, D. Cook, A.M. Rimando, Z. Pan, F.E. Dayan, B.P. Noonan & S.O. Duke",
+  "title": "Alkylresorcinol biosynthesis in plants",
+  "venue": "Plant Signaling & Behavior 5(10): 1286–1289",
+  "doi": "10.4161/psb.5.10.13062",
+  "tags": [
+   "other"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/46403724",
+  "pdf": true
+ },
+ {
+  "id": 48,
+  "year": 2010,
+  "authors": "Cook, D., A.M. Rimando, T.E. Clemente, F.E. Dayan, N.P.D. Nanayakkara, J. Schröder, Z. Pan, B.P. Noonan, M. Fishbein, S.O. Duke & S.R. Baerson",
+  "title": "Alkylresorcinol Synthases Expressed in Sorghum bicolor Root Hairs Play an Essential Role in the Biosynthesis of the Allelopathic Benzoquinone Sorgoleone",
+  "venue": "The Plant Cell 22(3): 867–887",
+  "doi": "10.1105/tpc.109.072397",
+  "tags": [
+   "other"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/42611131",
+  "pdf": true
+ },
+ {
+  "id": 49,
+  "year": 2010,
+  "authors": "Noonan, B.P. & J.W. Sites Jr",
+  "title": "Tracing the Origins of Iguanid Lizards and Boine Snakes of the Pacific",
+  "venue": "The American Naturalist 175(1): 61–72",
+  "doi": "10.1086/648607",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/40023117",
+  "pdf": true
+ },
+ {
+  "id": 50,
+  "year": 2009,
+  "authors": "Fouquet, A., V. Dubut, R.A. Hataway, A. Gilles, C. Scotti-Aaintagne, I. Scotti, & B.P. Noonan",
+  "title": "Isolation and characterisation of 19 microsatellite loci from the Amazonian frog Adenomera andreae (Amphibia: Anura: Leptodactylidae)",
+  "venue": "Conservation Genetics Resources 1(1): 217–220",
+  "doi": "10.1007/s12686-009-9053-4",
+  "tags": [
+   "other"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/225598215",
+  "pdf": true
+ },
+ {
+  "id": 51,
+  "year": 2009,
+  "authors": "Castoe, T.A., A.P. Jason de Koning, H-M. Kim, W. Gu, B.P. Noonan, G. Naylor, Z.J. Jiang, C.L. Parkinson, & D.D Pollock",
+  "title": "Evidence for an ancient adaptive episode of convergent molecular evolution",
+  "venue": "Proceedings of the National Academy of Sciences 106(22): 8986–8991",
+  "doi": "10.1073/pnas.0900233106",
+  "tags": [
+   "other"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/24403092",
+  "pdf": true
+ },
+ {
+  "id": 52,
+  "year": 2009,
+  "authors": "Noonan, B.P. & A.A. Comeault",
+  "title": "The role of predator selection on polymorphic aposematic poison frogs",
+  "venue": "Biology Letters 5(1): 51–54",
+  "doi": "10.1098/rsbl.2008.0586",
+  "tags": [
+   "signals"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/23483858",
+  "pdf": true
+ },
+ {
+  "id": 53,
+  "year": 2009,
+  "authors": "Noonan, B.P. & A.D. Yoder",
+  "title": "Anonymous nuclear markers for Malagasy plated lizards (Zonosaurus)",
+  "venue": "Molecular Ecology Resources 9(1): 402–404",
+  "doi": "10.1111/j.1755-0998.2008.02250.x",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/51119464",
+  "pdf": true
+ },
+ {
+  "id": 54,
+  "year": 2009,
+  "authors": "Raselimanana, A.P., B.P. Noonan*, K.P. Karanth, J. Gauthier, & A.D. Yoder",
+  "title": "Phylogeny and evolution of Malagasy plated lizards",
+  "venue": "Molecular Phylogenetics and Evolution 50(2): 336–344",
+  "doi": "10.1016/j.ympev.2008.10.004",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/23415452",
+  "pdf": true
+ },
+ {
+  "id": 55,
+  "year": 2008,
+  "authors": "Pramuk, J. B., Robertson, T., Sites, J.W. Jr. & B.P. Noonan",
+  "title": "Around the world in 10 million years: biogeography of the nearly cosmopolitan true toads (Anura: Bufonidae)",
+  "venue": "Global Ecology and Biogeography 17(1): 72–83",
+  "doi": "10.1111/j.1466-8238.2007.00348.x",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/228633365",
+  "pdf": true
+ },
+ {
+  "id": 56,
+  "year": 2007,
+  "authors": "Hawkins, M.A., J.W. Sites Jr. & B.P. Noonan",
+  "title": "Dendropsophus minutus (Anura: Hylidae) of the Guiana Shield: using DNA barcodes to assess identity and diversity",
+  "venue": "Zootaxa 1540(1)",
+  "doi": "10.11646/zootaxa.1540.1.3",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/228797024",
+  "pdf": true
+ },
+ {
+  "id": 57,
+  "year": 2007,
+  "authors": "Castoe, T.A., Stephens, T., Noonan, B.P. & C. Calestani",
+  "title": "A novel group of type I polyketide synthases (PKS) in animals and the complex phylogenomics of PKSs",
+  "venue": "Gene 392(1-2): 47–58",
+  "doi": "10.1016/j.gene.2006.11.005",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/6592848",
+  "pdf": true
+ },
+ {
+  "id": 58,
+  "year": 2006,
+  "authors": "Wollenberg, K., M. Veith, B.P. Noonan & S. Lötters",
+  "title": "Polymorphism versus species richness—systematics of large Dendrobates from the eastern Guiana Shield (Amphibia: Dendrobatidae)",
+  "venue": "Copeia: 623–629",
+  "doi": "10.1643/0045-8511(2006)6[623:pvsrol]2.0.co;2",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/221932397",
+  "pdf": true
+ },
+ {
+  "id": 59,
+  "year": 2006,
+  "authors": "Noonan, B.P. & P.T. Chippindale",
+  "title": "Vicariant Origin of Malagasy Reptiles Supports Late Cretaceous Antarctic Land Bridge",
+  "venue": "The American Naturalist 168(6): 730–741",
+  "doi": "10.1086/509052",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/6689128",
+  "pdf": true
+ },
+ {
+  "id": 60,
+  "year": 2006,
+  "authors": "Noonan, B.P. & P. Gaucher",
+  "title": "Refugial isolation and secondary contact in the dyeing poison frog Dendrobates tinctorius",
+  "venue": "Molecular Ecology 15(14): 4425–4435",
+  "doi": "10.1111/j.1365-294x.2006.03074.x",
+  "tags": [
+   "signals",
+   "biogeography"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/6691239",
+  "pdf": true
+ },
+ {
+  "id": 61,
+  "year": 2006,
+  "authors": "Grant, T.D., D.R. Frost, J.P. Caldwell, R. Gagliardo, C.F.B. Haddad, P.J.R. Kok, B.D. Means, B.P. Noonan, W. Schargel & W.C. Wheeler",
+  "title": "Phylogenetic systematics of dart-poison frogs and their relatives (Amphibia: Athesphatanura: Dendrobatidae)",
+  "venue": "Bulletin of the American Museum of Natural History 299: 1–262",
+  "doi": "10.1206/0003-0090(2006)299[1:psodfa]2.0.co;2",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": true,
+  "rg": "https://www.researchgate.net/publication/213771452",
+  "pdf": true
+ },
+ {
+  "id": 62,
+  "year": 2006,
+  "authors": "Noonan, B.P. & P.T. Chippindale",
+  "title": "Dispersal and vicariance: The complex evolutionary history of boid snakes",
+  "venue": "Molecular Phylogenetics and Evolution 40(2): 347–358",
+  "doi": "10.1016/j.ympev.2006.03.010",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/7155083",
+  "pdf": true
+ },
+ {
+  "id": 63,
+  "year": 2006,
+  "authors": "Noonan, B.P. & K.P. Wray",
+  "title": "Neotropical diversification: the effects of a complex history on diversity within the poison frog genus Dendrobates",
+  "venue": "Journal of Biogeography 33(6): 1007–1020",
+  "doi": "10.1111/j.1365-2699.2006.01483.x",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/227517287",
+  "pdf": true
+ },
+ {
+  "id": 64,
+  "year": 2005,
+  "authors": "Noonan, B.P. & P. Gaucher",
+  "title": "Phylogeography and demography of Guianan harlequin toads (Atelopus): diversification within a refuge",
+  "venue": "Molecular Ecology 14(10): 3017–3031",
+  "doi": "10.1111/j.1365-294x.2005.02624.x",
+  "tags": [
+   "biogeography"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/7658383",
+  "pdf": true
+ },
+ {
+  "id": 65,
+  "year": 2005,
+  "authors": "Harvey, M.B. & B.P. Noonan",
+  "title": "Bolivian glass frogs (Anura: Centrolenidae) with a description of a new species from Amazonia",
+  "venue": "Proceedings of the Biological Society of Washington 118(2): 428–441",
+  "doi": "10.2988/0006-324x(2005)118[428:bgfacw]2.0.co;2",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/285947755",
+  "pdf": true
+ },
+ {
+  "id": 66,
+  "year": 2003,
+  "authors": "Noonan, B.P. & R.M. Bonett",
+  "title": "A New Species of Hyalinobatrachium (Anura: Centrolenidae) from the Highlands of Guyana",
+  "venue": "Journal of Herpetology 37(1): 91–97",
+  "doi": "10.1670/0022-1511(2003)037[0091:ansoha]2.0.co;2",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/232672934",
+  "pdf": true
+ },
+ {
+  "id": 67,
+  "year": 2002,
+  "authors": "Lillywhite, H.B., P. de Delva & B.P. Noonan",
+  "title": "Patterns of gut passage time and the chronic retention of fecal mass in viperid snakes",
+  "venue": "Pp. 497–506 in G.W. Schuett, M. Höggren & H.W. Greene (eds.), Biology of the Vipers. Biological Sciences Press",
+  "doi": null,
+  "tags": [
+   "other"
+  ],
+  "featured": false,
+  "note": "Project profiled in Science (1999) 283: 623–625"
+ },
+ {
+  "id": 68,
+  "year": 2001,
+  "authors": "Smith, E.N. & B.P. Noonan",
+  "title": "A new species of Osteocephalus (Anura: Hylidae) from Guyana",
+  "venue": "Revista de Biología Tropical 49(1): 345–355",
+  "doi": null,
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/11563948",
+  "pdf": true
+ },
+ {
+  "id": 69,
+  "year": 2001,
+  "authors": "Lawson, D.P., B.P. Noonan & P.C. Ustach",
+  "title": "Atheris subocularis (Serpentes: Viperidae) revisited: molecular and morphological evidence for the resurrection of an enigmatic taxon",
+  "venue": "Copeia: 737–744",
+  "doi": "10.1643/0045-8511(2001)001[0737:assvrm]2.0.co;2",
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/250067247",
+  "pdf": true
+ },
+ {
+  "id": 70,
+  "year": 2000,
+  "authors": "Noonan, B.P",
+  "title": "Does the phylogeny of pelomedusoid turtles reflect vicariance due to continental drift?",
+  "venue": "Journal of Biogeography 27(5): 1245–1249",
+  "doi": "10.1046/j.1365-2699.2000.00483.x",
+  "tags": [
+   "biogeography",
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/227601244",
+  "pdf": true
+ },
+ {
+  "id": 71,
+  "year": 2000,
+  "authors": "Noonan, B.P. & M.B. Harvey",
+  "title": "A new species of glass frog (Anura: Centrolenidae) from the highlands of Guyana",
+  "venue": "Herpetologica 56(3): 294–302",
+  "doi": null,
+  "tags": [
+   "phylogenetics"
+  ],
+  "featured": false,
+  "rg": "https://www.researchgate.net/publication/288304227",
+  "pdf": true
+ },
+ {
+  "id": 72,
+  "year": 1996,
+  "authors": "Noonan, B.P",
+  "title": "Geographic distribution: Hyla chrysoscelis/versicolor",
+  "venue": "Herpetological Review 27: 208",
+  "doi": null,
+  "tags": [
+   "other"
+  ],
+  "featured": false
+ },
+ {
+  "id": 73,
+  "year": 1995,
+  "authors": "Noonan, B.P.",
+  "title": "Geographic distribution: Anolis equestris",
+  "venue": "Herpetological Review 26: 209",
+  "doi": null,
+  "tags": [
+   "other"
+  ],
+  "featured": false
+ }
+]
