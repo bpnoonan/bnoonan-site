@@ -2,7 +2,7 @@ export const site = {
   name: 'Brice P. Noonan',
   role: 'Evolutionary biologist & herpetologist',
   affiliation: 'Professor of Biology, University of Mississippi',
-  email: 'bpnoonan@gmail.com',
+  email: 'bnoonan@olemiss.edu',
   url: 'https://bnoonan.org',
   links: {
     scholar: 'https://scholar.google.com/citations?user=nKy6PXIAAAAJ&hl=en',
